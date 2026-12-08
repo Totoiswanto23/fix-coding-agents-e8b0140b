@@ -1,1 +1,0 @@
-Before calling any function or import you did not just read in this repo, open its real source or docs and quote the exact signature — never invent an API from memory.
