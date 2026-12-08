@@ -1,0 +1,1 @@
+{"description":"One system-prompt sentence that fixes coding agents: verify every API signature against its real source before calling it — make.fun One Sentence That Fixes Coding Agents bounty entry","main":"main.ts","name":"fix-coding-agents-e8b0140b","private":true,"type":"module","version":"1.0.0"}
